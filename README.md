@@ -52,7 +52,7 @@ Welcome to my GitHub profile! I'm **Ericalli**, a **Software Engineer** with ong
 
 ## 🌐 Portfolio & Resume
 
-- 🧠 **Portfolio:** [https://ericalliportfolio.framer.website](https://ericalliportfolio.framer.website) 
+- 🧠 **Portfolio:** (https://www.ericalli.online) 
 
 ---
 
